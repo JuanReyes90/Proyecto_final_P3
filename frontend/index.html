@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Directorio de Contactos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Directorio de Contactos</h1>
+
+    <form id="form-contacto">
+      <input type="hidden" id="contacto-id">
+      <input type="text" id="nombre" placeholder="Nombre" required>
+      <input type="text" id="telefono" placeholder="Teléfono" required>
+      <input type="email" id="correo" placeholder="Correo">
+      <input type="text" id="empresa" placeholder="Empresa">
+      <textarea id="notas" placeholder="Notas"></textarea>
+      <button type="submit" id="btn-submit">Agregar contacto</button>
+      <button type="button" id="btn-cancelar" style="display:none;">Cancelar edición</button>
+    </form>
+
+    <input type="text" id="buscador" placeholder="Buscar por nombre...">
+
+    <div id="mensaje"></div>
+    <div id="lista-contactos"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
