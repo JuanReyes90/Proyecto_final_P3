@@ -1,0 +1,167 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background-color: #f4f4f4;
+  margin: 0;
+  padding: 20px;
+}
+
+.container {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+h1 {
+  text-align: center;
+  color: #2c3e50;
+}
+
+/* ---------- Formulario ---------- */
+#form-contacto {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+#form-contacto input,
+#form-contacto textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+#form-contacto textarea {
+  resize: vertical;
+  min-height: 60px;
+}
+
+#form-contacto button {
+  padding: 10px;
+  border: none;
+  border-radius: 4px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+#btn-submit {
+  background-color: #3498db;
+  color: white;
+}
+
+#btn-submit:hover {
+  background-color: #2980b9;
+}
+
+#btn-cancelar {
+  background-color: #95a5a6;
+  color: white;
+}
+
+#btn-cancelar:hover {
+  background-color: #7f8c8d;
+}
+
+/* ---------- Buscador ---------- */
+#buscador {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+/* ---------- Mensajes de estado ---------- */
+#mensaje {
+  text-align: center;
+  padding: 8px;
+  margin-bottom: 10px;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+#mensaje.cargando {
+  background-color: #fdf6e3;
+  color: #8a6d00;
+}
+
+#mensaje.error {
+  background-color: #fdecea;
+  color: #c0392b;
+}
+
+#mensaje.exito {
+  background-color: #eafaf1;
+  color: #27ae60;
+}
+
+/* ---------- Tarjetas de contacto ---------- */
+#lista-contactos {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.contacto-card {
+  background: #fff;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+}
+
+.contacto-card h3 {
+  margin: 0 0 8px 0;
+  color: #2c3e50;
+}
+
+.contacto-card p {
+  margin: 4px 0;
+  color: #555;
+  font-size: 14px;
+}
+
+.contacto-card .notas {
+  font-style: italic;
+  color: #888;
+}
+
+.acciones {
+  margin-top: 10px;
+  display: flex;
+  gap: 8px;
+}
+
+.acciones button {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.btn-editar {
+  background-color: #f39c12;
+  color: white;
+}
+
+.btn-editar:hover {
+  background-color: #d68910;
+}
+
+.btn-eliminar {
+  background-color: #e74c3c;
+  color: white;
+}
+
+.btn-eliminar:hover {
+  background-color: #c0392b;
+}
